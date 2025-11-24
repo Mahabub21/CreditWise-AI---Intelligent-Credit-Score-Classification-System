@@ -1,0 +1,46 @@
+Credit Score Classification Model Summary
+==================================================
+
+Best Model: GradientBoosting
+Cross-validation Score: 0.6958899999999999
+Number of Features: 30
+Training Samples: 100000
+Test Samples: 50000
+
+All Model Scores:
+RandomForest: 0.6931
+XGBoost: 0.6896
+GradientBoosting: 0.6959
+LogisticRegression: 0.3708
+
+Feature List:
+1. Age
+2. Annual_Income
+3. Monthly_Inhand_Salary
+4. Num_Bank_Accounts
+5. Num_Credit_Card
+6. Interest_Rate
+7. Num_of_Loan
+8. Delay_from_due_date
+9. Num_of_Delayed_Payment
+10. Changed_Credit_Limit
+11. Num_Credit_Inquiries
+12. Outstanding_Debt
+13. Credit_Utilization_Ratio
+14. Total_EMI_per_month
+15. Amount_invested_monthly
+16. Monthly_Balance
+17. SSN_Valid
+18. Credit_History_Years
+19. Income_Consistency
+20. Debt_to_Income
+21. EMI_to_Income
+22. Month
+23. Name
+24. SSN
+25. Occupation
+26. Type_of_Loan
+27. Credit_Mix
+28. Credit_History_Age
+29. Payment_of_Min_Amount
+30. Payment_Behaviour
